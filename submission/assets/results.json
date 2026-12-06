@@ -1,0 +1,169 @@
+{
+  "collected_at": "2026-12-06 12:38:25",
+  "tcp": {
+    "connect_ms": 1.682,
+    "avg_rtt_ms": 0.083,
+    "throughput_kbps": 48006.1,
+    "messages": 20,
+    "bytes": 20480
+  },
+  "tcp_relay_100ms": {
+    "connect_ms": 10.724,
+    "avg_rtt_ms": 201.728,
+    "throughput_kbps": 40.5
+  },
+  "udp_clean": {
+    "sent": 60,
+    "delivered": 60,
+    "avg_latency_ms": 0.311,
+    "throughput_kbps": 1629.4
+  },
+  "udp_impaired": {
+    "sent": 60,
+    "delivered": 49,
+    "lost": 11,
+    "out_of_order": 9,
+    "duplicates": 0,
+    "delivery_ratio": 0.817,
+    "avg_latency_ms": 4.899,
+    "engine_dropped": 11,
+    "config": "loss 20%, reorder 10%, seed 42"
+  },
+  "rudp_clean": {
+    "packets": 16,
+    "transmissions": 16,
+    "retransmissions": 0,
+    "efficiency": 1.0,
+    "throughput_kbps": 43737.3,
+    "duration_s": 0.003
+  },
+  "rudp_loss25": {
+    "packets": 16,
+    "transmissions": 30,
+    "retransmissions": 14,
+    "duplicates_discarded": 6,
+    "efficiency": 0.533,
+    "throughput_kbps": 267.9,
+    "duration_s": 0.489,
+    "intact": true,
+    "config": "16 KB, W=8, RTO=150 ms, loss 25%, seed 42"
+  },
+  "rudp_window_sweep_kbps": {
+    "config": "32 KB, 20 ms one-way delay (RTT ~40 ms), RTO 500 ms",
+    "throughput": {
+      "1": 128.0,
+      "2": 250.1,
+      "4": 477.4,
+      "8": 876.4,
+      "16": 1491.2,
+      "32": 2342.9
+    }
+  },
+  "benchmark_64kb": [
+    {
+      "loss_pct": 0,
+      "protocol": "TCP",
+      "intact": true,
+      "time_s": 0.001,
+      "throughput_kbps": 482814.3,
+      "bytes_received": 65536,
+      "lost_chunks": 0,
+      "retransmissions": 0
+    },
+    {
+      "loss_pct": 0,
+      "protocol": "UDP",
+      "intact": true,
+      "time_s": 0.031,
+      "throughput_kbps": 17014.7,
+      "bytes_received": 65536,
+      "lost_chunks": 0,
+      "retransmissions": 0
+    },
+    {
+      "loss_pct": 0,
+      "protocol": "Reliable UDP",
+      "intact": true,
+      "time_s": 0.02,
+      "throughput_kbps": 26699.0,
+      "bytes_received": 65536,
+      "lost_chunks": 0,
+      "retransmissions": 0
+    },
+    {
+      "loss_pct": 15,
+      "protocol": "TCP",
+      "intact": true,
+      "time_s": 0.011,
+      "throughput_kbps": 49137.6,
+      "bytes_received": 65536,
+      "lost_chunks": 0,
+      "retransmissions": 0
+    },
+    {
+      "loss_pct": 15,
+      "protocol": "UDP",
+      "intact": false,
+      "time_s": 0.031,
+      "throughput_kbps": 14004.2,
+      "bytes_received": 54272,
+      "lost_chunks": 11,
+      "retransmissions": 0
+    },
+    {
+      "loss_pct": 15,
+      "protocol": "Reliable UDP",
+      "intact": true,
+      "time_s": 0.548,
+      "throughput_kbps": 956.0,
+      "bytes_received": 65536,
+      "lost_chunks": 0,
+      "retransmissions": 26
+    },
+    {
+      "loss_pct": 30,
+      "protocol": "TCP",
+      "intact": true,
+      "time_s": 0.011,
+      "throughput_kbps": 48836.4,
+      "bytes_received": 65536,
+      "lost_chunks": 0,
+      "retransmissions": 0
+    },
+    {
+      "loss_pct": 30,
+      "protocol": "UDP",
+      "intact": false,
+      "time_s": 0.031,
+      "throughput_kbps": 11376.4,
+      "bytes_received": 44032,
+      "lost_chunks": 21,
+      "retransmissions": 0
+    },
+    {
+      "loss_pct": 30,
+      "protocol": "Reliable UDP",
+      "intact": true,
+      "time_s": 0.998,
+      "throughput_kbps": 525.3,
+      "bytes_received": 65536,
+      "lost_chunks": 0,
+      "retransmissions": 61
+    }
+  ],
+  "congestion": {
+    "reno_avg_cwnd": 22.74,
+    "tahoe_avg_cwnd": 19.63,
+    "reno_loss_events": 7,
+    "reno_timeouts": 1,
+    "config": "120 rounds, capacity 24, buffer 6, seed 7"
+  },
+  "flow_control": {
+    "steps": 248,
+    "blocked_steps": 174,
+    "max_buffer": 6,
+    "capacity": 6,
+    "overflowed": false,
+    "config": "80 pkts, W=8, buffer 6, consume 0.3/step, seed 1"
+  }
+}
