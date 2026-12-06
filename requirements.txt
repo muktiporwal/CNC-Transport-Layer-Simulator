@@ -1,0 +1,11 @@
+# Core runtime
+streamlit>=1.60
+plotly>=5.20
+# pandas 2.2.x pinned: newer pandas wheels were blocked by Windows
+# Smart App Control (unsigned DLLs) on the development machine.
+pandas==2.2.3
+pytz
+tzdata
+
+# Testing
+pytest>=8.0

@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+results/
+.venv/
+venv/
+.streamlit/
+
+# Personal study/preparation documents (not part of the committed project)
+FINAL_VALIDATION_REPORT.pdf
+PRESENTER_BRIEFING.pdf
+submission/VIVA_QA.pdf
+submission/LIMITATIONS_DEFENSE.pdf
+submission/FINAL_CHECKLIST.pdf
+submission/DEMO_SCRIPT.pdf
