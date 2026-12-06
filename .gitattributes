@@ -1,0 +1,6 @@
+# Keep binary files untouched by line-ending conversion
+*.pdf  binary
+*.pptx binary
+*.png  binary
+*.jpg  binary
+*.bat  text eol=crlf
